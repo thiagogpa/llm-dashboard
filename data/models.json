@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-22",
-  "prices_date": "2026-11-22",
-  "quality_date": "2026-11-22",
+  "generated_at": "2026-11-29",
+  "prices_date": "2026-11-29",
+  "quality_date": "2026-11-29",
   "quality_source": "seed (no API key)",
   "subs_date": "2026-06-15",
-  "model_count": 46,
-  "unmatched_price_only": 403,
+  "model_count": 44,
+  "unmatched_price_only": 404,
   "models": [
     {
       "id": "anthropic/claude-opus-4.8",
@@ -481,8 +481,8 @@
       "provider": "deepseek",
       "hermes_ready": true,
       "hermes_provider": "deepseek",
-      "input_per_mtok": 0.9,
-      "output_per_mtok": 1.5,
+      "input_per_mtok": 0.89,
+      "output_per_mtok": 1.5069,
       "is_free": false,
       "context_length": 1048576,
       "scores": {
@@ -499,15 +499,15 @@
         "overall": 53.1
       },
       "profile_costs": {
-        "orchestrator": 21.0,
-        "subagent": 42.0,
-        "coding": 10.5,
-        "overall": 21.0
+        "orchestrator": 20.8845,
+        "subagent": 41.769,
+        "coding": 10.4422,
+        "overall": 20.8845
       },
       "profile_values": {
         "orchestrator": 0.76,
         "subagent": 0.82,
-        "coding": 0.77,
+        "coding": 0.78,
         "overall": 0.84
       }
     },
@@ -805,8 +805,8 @@
       "provider": "qwen",
       "hermes_ready": true,
       "hermes_provider": "qwen-oauth",
-      "input_per_mtok": 0.45,
-      "output_per_mtok": 3.0,
+      "input_per_mtok": 0.5,
+      "output_per_mtok": 3.6,
       "is_free": false,
       "context_length": 262144,
       "scores": {
@@ -823,16 +823,16 @@
         "overall": 49.8
       },
       "profile_costs": {
-        "orchestrator": 21.75,
-        "subagent": 43.5,
-        "coding": 10.875,
-        "overall": 21.75
+        "orchestrator": 25.5,
+        "subagent": 51.0,
+        "coding": 12.75,
+        "overall": 25.5
       },
       "profile_values": {
-        "orchestrator": 0.9,
-        "subagent": 0.62,
-        "coding": 0.52,
-        "overall": 0.76
+        "orchestrator": 0.76,
+        "subagent": 0.53,
+        "coding": 0.44,
+        "overall": 0.65
       }
     },
     {
@@ -913,8 +913,8 @@
       "provider": "moonshotai",
       "hermes_ready": true,
       "hermes_provider": "kimi-coding",
-      "input_per_mtok": 0.5,
-      "output_per_mtok": 2.5,
+      "input_per_mtok": 0.6,
+      "output_per_mtok": 3.0,
       "is_free": false,
       "context_length": 262144,
       "scores": {
@@ -931,16 +931,16 @@
         "overall": 49.0
       },
       "profile_costs": {
-        "orchestrator": 20.0,
-        "subagent": 40.0,
-        "coding": 10.0,
-        "overall": 20.0
+        "orchestrator": 24.0,
+        "subagent": 48.0,
+        "coding": 12.0,
+        "overall": 24.0
       },
       "profile_values": {
-        "orchestrator": 0.98,
-        "subagent": 0.7,
-        "coding": 0.58,
-        "overall": 0.81
+        "orchestrator": 0.82,
+        "subagent": 0.58,
+        "coding": 0.48,
+        "overall": 0.68
       }
     },
     {
@@ -1016,80 +1016,8 @@
       }
     },
     {
-      "id": "moonshotai/kimi-k2",
-      "name": "MoonshotAI: Kimi K2 0711",
-      "provider": "moonshotai",
-      "hermes_ready": true,
-      "hermes_provider": "kimi-coding",
-      "input_per_mtok": 0.57,
-      "output_per_mtok": 2.3,
-      "is_free": false,
-      "context_length": 131072,
-      "scores": {
-        "overall": 47.5,
-        "reasoning": 48.0,
-        "coding": 38.0,
-        "agents": 28.0
-      },
-      "data_quality": "estimated",
-      "profile_scores": {
-        "orchestrator": 36.0,
-        "subagent": 43.0,
-        "coding": 38.0,
-        "overall": 47.5
-      },
-      "profile_costs": {
-        "orchestrator": 20.05,
-        "subagent": 40.1,
-        "coding": 10.025,
-        "overall": 20.05
-      },
-      "profile_values": {
-        "orchestrator": 0.84,
-        "subagent": 0.75,
-        "coding": 0.72,
-        "overall": 0.79
-      }
-    },
-    {
       "id": "moonshotai/kimi-k2-0905",
       "name": "MoonshotAI: Kimi K2 0905",
-      "provider": "moonshotai",
-      "hermes_ready": true,
-      "hermes_provider": "kimi-coding",
-      "input_per_mtok": 0.6,
-      "output_per_mtok": 2.5,
-      "is_free": false,
-      "context_length": 262144,
-      "scores": {
-        "overall": 47.5,
-        "reasoning": 48.0,
-        "coding": 38.0,
-        "agents": 28.0
-      },
-      "data_quality": "estimated",
-      "profile_scores": {
-        "orchestrator": 36.0,
-        "subagent": 43.0,
-        "coding": 38.0,
-        "overall": 47.5
-      },
-      "profile_costs": {
-        "orchestrator": 21.5,
-        "subagent": 43.0,
-        "coding": 10.75,
-        "overall": 21.5
-      },
-      "profile_values": {
-        "orchestrator": 0.78,
-        "subagent": 0.7,
-        "coding": 0.67,
-        "overall": 0.73
-      }
-    },
-    {
-      "id": "moonshotai/kimi-k2-thinking",
-      "name": "MoonshotAI: Kimi K2 Thinking",
       "provider": "moonshotai",
       "hermes_ready": true,
       "hermes_provider": "kimi-coding",
