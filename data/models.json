@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06",
-  "prices_date": "2026-12-06",
-  "quality_date": "2026-12-06",
+  "generated_at": "2026-12-13",
+  "prices_date": "2026-12-13",
+  "quality_date": "2026-12-13",
   "quality_source": "seed (no API key)",
   "subs_date": "2026-06-15",
-  "model_count": 40,
-  "unmatched_price_only": 390,
+  "model_count": 38,
+  "unmatched_price_only": 394,
   "models": [
     {
       "id": "anthropic/claude-opus-4.8",
@@ -229,8 +229,8 @@
       "provider": "moonshotai",
       "hermes_ready": true,
       "hermes_provider": "kimi-coding",
-      "input_per_mtok": 0.95,
-      "output_per_mtok": 4.0,
+      "input_per_mtok": 0.65,
+      "output_per_mtok": 3.41,
       "is_free": false,
       "context_length": 262144,
       "scores": {
@@ -247,16 +247,16 @@
         "overall": 57.3
       },
       "profile_costs": {
-        "orchestrator": 34.25,
-        "subagent": 68.5,
-        "coding": 17.125,
-        "overall": 34.25
+        "orchestrator": 26.8,
+        "subagent": 53.6,
+        "coding": 13.4,
+        "overall": 26.8
       },
       "profile_values": {
-        "orchestrator": 0.61,
-        "subagent": 0.51,
-        "coding": 0.48,
-        "overall": 0.56
+        "orchestrator": 0.78,
+        "subagent": 0.65,
+        "coding": 0.61,
+        "overall": 0.71
       }
     },
     {
@@ -656,78 +656,6 @@
       }
     },
     {
-      "id": "openai/gpt-5-image",
-      "name": "OpenAI: GPT-5 Image",
-      "provider": "openai",
-      "hermes_ready": true,
-      "hermes_provider": "openai-codex",
-      "input_per_mtok": 10.0,
-      "output_per_mtok": 10.0,
-      "is_free": false,
-      "context_length": 400000,
-      "scores": {
-        "overall": 53.0,
-        "reasoning": 52.0,
-        "coding": 43.0,
-        "agents": 34.0
-      },
-      "data_quality": "estimated",
-      "profile_scores": {
-        "orchestrator": 41.2,
-        "subagent": 47.5,
-        "coding": 43.0,
-        "overall": 53.0
-      },
-      "profile_costs": {
-        "orchestrator": 200.0,
-        "subagent": 400.0,
-        "coding": 100.0,
-        "overall": 200.0
-      },
-      "profile_values": {
-        "orchestrator": 0.1,
-        "subagent": 0.08,
-        "coding": 0.08,
-        "overall": 0.09
-      }
-    },
-    {
-      "id": "openai/o3",
-      "name": "OpenAI: o3",
-      "provider": "openai",
-      "hermes_ready": true,
-      "hermes_provider": "openai-codex",
-      "input_per_mtok": 2.0,
-      "output_per_mtok": 8.0,
-      "is_free": false,
-      "context_length": 200000,
-      "scores": {
-        "overall": 52.0,
-        "reasoning": 62.0,
-        "coding": 43.0,
-        "agents": 28.0
-      },
-      "data_quality": "estimated",
-      "profile_scores": {
-        "orchestrator": 41.6,
-        "subagent": 52.5,
-        "coding": 43.0,
-        "overall": 52.0
-      },
-      "profile_costs": {
-        "orchestrator": 70.0,
-        "subagent": 140.0,
-        "coding": 35.0,
-        "overall": 70.0
-      },
-      "profile_values": {
-        "orchestrator": 0.28,
-        "subagent": 0.26,
-        "coding": 0.23,
-        "overall": 0.25
-      }
-    },
-    {
       "id": "anthropic/claude-sonnet-4.6",
       "name": "Anthropic: Claude Sonnet 4.6",
       "provider": "anthropic",
@@ -805,7 +733,7 @@
       "provider": "qwen",
       "hermes_ready": true,
       "hermes_provider": "qwen-oauth",
-      "input_per_mtok": 0.5,
+      "input_per_mtok": 0.6,
       "output_per_mtok": 3.6,
       "is_free": false,
       "context_length": 262144,
@@ -823,16 +751,16 @@
         "overall": 49.8
       },
       "profile_costs": {
-        "orchestrator": 25.5,
-        "subagent": 51.0,
-        "coding": 12.75,
-        "overall": 25.5
+        "orchestrator": 27.0,
+        "subagent": 54.0,
+        "coding": 13.5,
+        "overall": 27.0
       },
       "profile_values": {
-        "orchestrator": 0.76,
-        "subagent": 0.53,
-        "coding": 0.44,
-        "overall": 0.65
+        "orchestrator": 0.72,
+        "subagent": 0.5,
+        "coding": 0.42,
+        "overall": 0.61
       }
     },
     {
@@ -1420,7 +1348,7 @@
       "input_per_mtok": 0.075,
       "output_per_mtok": 0.2,
       "is_free": false,
-      "context_length": 256000,
+      "context_length": 131072,
       "scores": {
         "overall": 32.0,
         "reasoning": 33.0,
