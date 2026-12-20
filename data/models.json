@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13",
-  "prices_date": "2026-12-13",
-  "quality_date": "2026-12-13",
+  "generated_at": "2026-12-20",
+  "prices_date": "2026-12-20",
+  "quality_date": "2026-12-20",
   "quality_source": "seed (no API key)",
   "subs_date": "2026-06-15",
   "model_count": 38,
-  "unmatched_price_only": 394,
+  "unmatched_price_only": 405,
   "models": [
     {
       "id": "anthropic/claude-opus-4.8",
@@ -481,8 +481,8 @@
       "provider": "deepseek",
       "hermes_ready": true,
       "hermes_provider": "deepseek",
-      "input_per_mtok": 0.89,
-      "output_per_mtok": 1.5069,
+      "input_per_mtok": 0.881228,
+      "output_per_mtok": 1.5082,
       "is_free": false,
       "context_length": 1048576,
       "scores": {
@@ -499,16 +499,16 @@
         "overall": 53.1
       },
       "profile_costs": {
-        "orchestrator": 20.8845,
-        "subagent": 41.769,
-        "coding": 10.4422,
-        "overall": 20.8845
+        "orchestrator": 20.7594,
+        "subagent": 41.5188,
+        "coding": 10.3797,
+        "overall": 20.7594
       },
       "profile_values": {
-        "orchestrator": 0.76,
+        "orchestrator": 0.77,
         "subagent": 0.82,
         "coding": 0.78,
-        "overall": 0.84
+        "overall": 0.85
       }
     },
     {
@@ -733,8 +733,8 @@
       "provider": "qwen",
       "hermes_ready": true,
       "hermes_provider": "qwen-oauth",
-      "input_per_mtok": 0.6,
-      "output_per_mtok": 3.6,
+      "input_per_mtok": 0.45,
+      "output_per_mtok": 3.0,
       "is_free": false,
       "context_length": 262144,
       "scores": {
@@ -751,16 +751,16 @@
         "overall": 49.8
       },
       "profile_costs": {
-        "orchestrator": 27.0,
-        "subagent": 54.0,
-        "coding": 13.5,
-        "overall": 27.0
+        "orchestrator": 21.75,
+        "subagent": 43.5,
+        "coding": 10.875,
+        "overall": 21.75
       },
       "profile_values": {
-        "orchestrator": 0.72,
-        "subagent": 0.5,
-        "coding": 0.42,
-        "overall": 0.61
+        "orchestrator": 0.9,
+        "subagent": 0.62,
+        "coding": 0.52,
+        "overall": 0.76
       }
     },
     {
@@ -805,8 +805,8 @@
       "provider": "moonshotai",
       "hermes_ready": true,
       "hermes_provider": "kimi-coding",
-      "input_per_mtok": 0.5,
-      "output_per_mtok": 2.5,
+      "input_per_mtok": 0.6,
+      "output_per_mtok": 3.0,
       "is_free": false,
       "context_length": 262144,
       "scores": {
@@ -823,16 +823,16 @@
         "overall": 49.0
       },
       "profile_costs": {
-        "orchestrator": 20.0,
-        "subagent": 40.0,
-        "coding": 10.0,
-        "overall": 20.0
+        "orchestrator": 24.0,
+        "subagent": 48.0,
+        "coding": 12.0,
+        "overall": 24.0
       },
       "profile_values": {
-        "orchestrator": 0.98,
-        "subagent": 0.7,
-        "coding": 0.58,
-        "overall": 0.81
+        "orchestrator": 0.82,
+        "subagent": 0.58,
+        "coding": 0.48,
+        "overall": 0.68
       }
     },
     {
@@ -841,8 +841,8 @@
       "provider": "deepseek",
       "hermes_ready": true,
       "hermes_provider": "deepseek",
-      "input_per_mtok": 0.28,
-      "output_per_mtok": 0.42,
+      "input_per_mtok": 0.26,
+      "output_per_mtok": 0.38,
       "is_free": false,
       "context_length": 163840,
       "scores": {
@@ -859,16 +859,16 @@
         "overall": 48.5
       },
       "profile_costs": {
-        "orchestrator": 6.3,
-        "subagent": 12.6,
-        "coding": 3.15,
-        "overall": 6.3
+        "orchestrator": 5.8,
+        "subagent": 11.6,
+        "coding": 2.9,
+        "overall": 5.8
       },
       "profile_values": {
-        "orchestrator": 2.28,
-        "subagent": 2.52,
-        "coding": 2.47,
-        "overall": 2.56
+        "orchestrator": 2.47,
+        "subagent": 2.73,
+        "coding": 2.68,
+        "overall": 2.78
       }
     },
     {
